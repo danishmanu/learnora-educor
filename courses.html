@@ -43,10 +43,15 @@
   transform: translateY(-4px);
   transition: 0.3s ease;
 }
-.course-img {
-  height: 200px;        /* same height as previous cards */
-  width: 100%;
-  object-fit: cover;   /* keeps image proportional */
+.course-img, .bundle-img{
+  height: 200px;
+  object-fit: cover;
+}
+
+.card ul{
+  text-align: left;
+  
+  max-width: 220px;
 }
 .bundle-img {
   height: 200px;
@@ -108,18 +113,18 @@
 
       <div class="container">
 
-        <div class="row gy-4 d-flex justify-content-center">
+        <div class="row gy-4 d-flex justify-content-center align-items-center">
           <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
 
 <h1 class="text-center fw-bolder" style="color: black;">OUR COURSES</h1>
  <div class="container my-5">
-  <div class="row g-4">
+  <div class="row g-4 justify-content-center">
 
     <!-- 1. Healthcare Mastery Bundle -->
     <div class="col-md-6 col-lg-4">
       <div class="card shadow-sm rounded-4 border-0 h-100">
-        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3"
+        <img src="assets/img/healthbundle.jpg"
              class="card-img-top rounded-top-4 bundle-img"
              alt="Healthcare Program">
 
@@ -164,7 +169,7 @@
     <!-- 2. Medical Coding Career Bundle -->
     <div class="col-md-6 col-lg-4">
       <div class="card shadow-sm rounded-4 border-0 h-100">
-        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118"
+        <img src="assets/img/medicalbundle.jpg"
              class="card-img-top rounded-top-4 bundle-img"
              alt="Medical Coding">
 
@@ -209,7 +214,7 @@
     <!-- 3. Online Income Mastery Bundle -->
     <div class="col-md-6 col-lg-4">
       <div class="card shadow-sm rounded-4 border-0 h-100">
-        <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df"
+        <img src="assets/img/incomebundel.jpg"
              class="card-img-top rounded-top-4 bundle-img"
              alt="Online Income">
 
@@ -253,17 +258,193 @@
   </div>
 </div>
 
-          <!-- <h2 class="text-center fw-bold">Online Income Courses</H2> -->
-        
+          <h2 class="text-center fw-bold">Online Income Courses</H2>
+            <div class="container my-4">
+<div class="row g-4 justify-content-center">
+    <div class="col-md-6 col-lg-3 d-flex">
+        <div class="card shadow-sm rounded-4 border-0 h-100 w-100">
+       <img src="assets/img/aitool.avif"
+ class="card-img-top rounded-top-4 course-img" alt="AI Tools">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-semibold text-center">AI Tools for Online Income</h5>
+            <p class="small text-muted text-center">
+              Learn how AI tools help in content creation, marketing, freelancing, and digital services.
+            </p>
+
+            <h6 class="fw-semibold small mb-1">What You Will Learn</h6>
+            <ul class="small ps-3 mb-3">
+              <li>AI tools for content & marketing</li>
+              <li>AI for social media & design</li>
+              <li>Monetizing AI tools</li>
+            </ul>
+
+            <h6 class="fw-semibold small mb-1">Why Join</h6>
+            <p class="small text-muted">Quick, practical, career-focused, and beginner-friendly.</p>
+
+            <div class="d-flex justify-content-between small mb-2">
+              <span class="fw-bold">⏱️ 1 Week</span>
+              <span class="fw-bold">💰 ₹499</span>
+            </div>
+
+            <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20join%20AI%20Tools%20for%20Online%20Income"
+               class="btn btn-success w-100 rounded-3 fw-semibold mt-auto" target="_blank">
+              Enroll via WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Digital Marketing Essentials -->
+      <div class="col-md-6 col-lg-3 d-flex">
+        <div class="card shadow-sm rounded-4 border-0 h-100 w-100">
+          <img src="assets/img/digital.jpg"
+               class="card-img-top rounded-top-4 course-img" alt="Digital Marketing">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-semibold text-center">Digital Marketing Essentials</h5>
+            <p class="small text-muted text-center">
+              Understand social media marketing, online campaigns, and content strategies.
+            </p>
+
+            <h6 class="fw-semibold small mb-1">What You Will Learn</h6>
+            <ul class="small ps-3 mb-3">
+              <li>Social media marketing basics</li>
+              <li>Ads Manager & campaigns</li>
+              <li>Content creation strategies</li>
+              <li>Building online presence</li>
+            </ul>
+
+            <h6 class="fw-semibold small mb-1">Why Join</h6>
+            <p class="small text-muted">Quick, practical, career-focused, and beginner-friendly.</p>
+
+            <div class="d-flex justify-content-between small mb-2">
+              <span class="fw-bold">⏱️ 1 Week</span>
+              <span class="fw-bold">💰 ₹499</span>
+            </div>
+
+            <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20join%20Digital%20Marketing%20Essentials"
+               class="btn btn-success w-100 rounded-3 fw-semibold mt-auto" target="_blank">
+              Enroll via WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Affiliate Marketing -->
+      <div class="col-md-6 col-lg-3 d-flex">
+        <div class="card shadow-sm rounded-4 border-0 h-100 w-100">
+          <img src="assets/img/affiliate.jpg"
+               class="card-img-top rounded-top-4 course-img" alt="Affiliate Marketing">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-semibold text-center">Affiliate Marketing Essentials</h5>
+            <p class="small text-muted text-center">
+              Learn how to promote products online and earn commissions.
+            </p>
+
+            <h6 class="fw-semibold small mb-1">What You Will Learn</h6>
+            <ul class="small ps-3 mb-3">
+              <li>Affiliate networks basics</li>
+              <li>Choosing products to promote</li>
+              <li>Traffic & earning strategies</li>
+              <li>Affiliate tools & platforms</li>
+            </ul>
+
+            <h6 class="fw-semibold small mb-1">Why Join</h6>
+            <p class="small text-muted">Quick, practical, career-focused, and beginner-friendly.</p>
+
+            <div class="d-flex justify-content-between small mb-2">
+              <span class="fw-bold">⏱️ 1 Week</span>
+              <span class="fw-bold">💰 ₹499</span>
+            </div>
+
+            <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20join%20Affiliate%20Marketing%20Essentials"
+               class="btn btn-success w-100 rounded-3 fw-semibold mt-auto" target="_blank">
+              Enroll via WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Become an Online Tutor -->
+      <div class="col-md-6 col-lg-3 d-flex">
+        <div class="card shadow-sm rounded-4 border-0 h-100 w-100">
+         <img src="assets/img/onlinetutor.avif"
+               class="card-img-top rounded-top-4 course-img" alt="Online Tutor">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-semibold text-center">Become an Online Tutor</h5>
+            <p class="small text-muted text-center">
+              Start teaching online using the right tools and platforms.
+            </p>
+
+            <h6 class="fw-semibold small mb-1">What You Will Learn</h6>
+            <ul class="small ps-3 mb-3">
+              <li>Setting up tutoring services</li>
+              <li>Online teaching tools</li>
+              <li>Creating engaging lessons</li>
+              <li>Attracting students</li>
+            </ul>
+
+            <h6 class="fw-semibold small mb-1">Why Join</h6>
+            <p class="small text-muted">Quick, practical, career-focused, and beginner-friendly.</p>
+
+            <div class="d-flex justify-content-between small mb-2">
+              <span class="fw-bold">⏱️ 1 Week</span>
+              <span class="fw-bold">💰 ₹499</span>
+            </div>
+
+            <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20join%20Become%20an%20Online%20Tutor"
+               class="btn btn-success w-100 rounded-3 fw-semibold mt-auto" target="_blank">
+              Enroll via WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 d-flex">
+  <div class="card shadow-sm rounded-4 border-0 h-100 w-100">
+    <img src="assets/img/onlinebusiness.jpg"
+         class="card-img-top rounded-top-4 course-img" alt="Online Business Management">
+
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title fw-semibold text-center">Online Business Management Basics</h5>
+
+      <p class="small text-muted text-center">
+        Learn how to manage online business operations, clients, and digital workflows efficiently.
+      </p>
+
+      <h6 class="fw-semibold small mb-1">What You Will Learn</h6>
+      <ul class="small ps-3 mb-3">
+        <li>Online business operations & workflow management</li>
+        <li>Client communication & project management</li>
+        <li>Tools to streamline digital tasks</li>
+        <li>Strategies for running small online ventures</li>
+      </ul>
+
+      <h6 class="fw-semibold small mb-1">Why Join</h6>
+      <p class="small text-muted">Quick, practical, career-focused, and beginner-friendly.</p>
+
+      <div class="d-flex justify-content-between small mb-2">
+        <span class="fw-bold">⏱️ 1 Week</span>
+        <span class="fw-bold">💰 ₹499</span>
+      </div>
+
+      <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20join%20Online%20Business%20Management%20Basics"
+         class="btn btn-success w-100 rounded-3 fw-semibold mt-auto" target="_blank">
+        Enroll via WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+  </div>
+  </div>
+  
           <!-- End Service Item -->
 <h2 class="text-center fw-bold">Healthcare Career Courses</H2>
           <div class="container my-4">
-  <div class="row g-4">
+<div class="row g-4 justify-content-center">
 
     <!-- 1. Medical Terminology -->
     <div class="col-md-6 col-lg-3">
       <div class="card shadow-sm rounded-4 border-0 h-100">
-        <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+        <img src="assets/img/medtermi.jpg"
              class="card-img-top rounded-top-4 course-img"
              alt="Medical Terminology">
 
@@ -302,7 +483,7 @@
     <!-- 2. ICD-10 -->
     <div class="col-md-6 col-lg-3">
       <div class="card shadow-sm rounded-4 border-0 h-100">
-        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118"
+        <img src="assets/img/icd.jpg"
              class="card-img-top rounded-top-4 course-img"
              alt="ICD Coding">
 
@@ -341,7 +522,7 @@
     <!-- 3. Medical Billing -->
     <div class="col-md-6 col-lg-3">
       <div class="card shadow-sm rounded-4 border-0 h-100">
-        <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063"
+        <img src="assets/img/bill.jpg"
              class="card-img-top rounded-top-4 course-img"
              alt="Medical Billing">
 
@@ -380,7 +561,7 @@
     <!-- 4. AI in Healthcare -->
     <div class="col-md-6 col-lg-3">
       <div class="card shadow-sm rounded-4 border-0 h-100">
-        <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232"
+        <img src="assets/img/ai.jpg"
              class="card-img-top rounded-top-4 course-img"
              alt="AI Healthcare">
 
@@ -415,6 +596,46 @@
         </div>
       </div>
     </div>
+<div class="col-md-6 col-lg-3">
+  <div class="card shadow-sm rounded-4 border-0 h-100">
+    
+    <img src="assets/img/jobread.jpg"
+         class="card-img-top rounded-top-4 course-img"
+         alt="Professional Etiquette">
+
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title fw-semibold">Job Readiness & Professional Etiquette</h5>
+
+      <p class="small text-muted">
+        Learn essential workplace behavior, communication skills, and professional practices required for career success.
+      </p>
+
+      <h6 class="fw-semibold small mb-1">What You Will Learn</h6>
+      <ul class="small ps-3 mb-3">
+        <li>Workplace communication & etiquette</li>
+        <li>Effective email & meeting practices</li>
+        <li>Teamwork & time management</li>
+        <li>Professional behavior tips</li>
+      </ul>
+
+      <h6 class="fw-semibold small mb-1">Why Join</h6>
+      <p class="small text-muted">
+        Quick, practical, career-focused, and beginner-friendly.
+      </p>
+
+      <div class="d-flex justify-content-between small mb-2">
+        <span class="fw-bold">⏱️ 1 Week</span>
+        <span class="fw-bold">💰 ₹499</span>
+      </div>
+
+      <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20join%20Job%20Readiness%20%26%20Professional%20Etiquette"
+         class="btn btn-success w-100 rounded-3 fw-semibold mt-auto" target="_blank">
+        Enroll via WhatsApp
+      </a>
+
+    </div>
+  </div>
+</div>
 
   </div>
 </div>
