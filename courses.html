@@ -36,9 +36,21 @@
   ======================================================== -->
 </head>
 <style>
+  a {
+    text-decoration: none !important;
+  }
   .card:hover {
   transform: translateY(-4px);
   transition: 0.3s ease;
+}
+.course-img {
+  height: 200px;        /* same height as previous cards */
+  width: 100%;
+  object-fit: cover;   /* keeps image proportional */
+}
+.bundle-img {
+  height: 200px;
+  object-fit: cover;
 }
 </style>
 <body class="index-page">
@@ -101,192 +113,311 @@
 
 
 <h1 class="text-center fw-bolder" style="color: black;">OUR COURSES</h1>
-          <h2 class="text-center fw-bold">Online Income Courses</H2>
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-             <div class="card shadow-sm rounded-4 border-0">
-        
-        <!-- Image -->
-        <img src="https://imgs.search.brave.com/ESv76RG4Ro5_FAK4AgeCxJhUDQo5yJu_G-7Tjo19NDg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/Z3JhZGllbnQtdWkt/dXgtYmFja2dyb3Vu/ZF8yMy0yMTQ5MDQ3/MDExLmpwZz9zZW10/PWFpc19oeWJyaWQm/dz03NDAmcT04MA" class="card-img-top rounded-top-4" alt="Course">
+ <div class="container my-5">
+  <div class="row g-4">
 
-        <!-- Body -->
-        <div class="card-body">
-          <h5 class="card-title fw-semibold">Modern Web Design Course</h5>
-          <p class="card-text text-muted small">
-            Learn UI/UX, HTML, CSS & modern layouts with real projects.
+    <!-- 1. Healthcare Mastery Bundle -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow-sm rounded-4 border-0 h-100">
+        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3"
+             class="card-img-top rounded-top-4 bundle-img"
+             alt="Healthcare Program">
+
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-semibold">
+            Healthcare Mastery Bundle – 1 Year Career Program
+          </h5>
+
+          <p class="small text-muted">
+            One program. Multiple skills. Better career opportunities.
           </p>
 
-          <!-- Info -->
-          <div class="d-flex justify-content-between small text-muted mb-3">
-            <span style="color: black; font-weight: bolder;">⏱️ 4 Weeks</span>
-            <span style="color: black; font-weight: bolder;">₹400</span>
+          <h6 class="fw-semibold small mb-1">Courses Included</h6>
+          <ul class="small ps-3 mb-3">
+            <li>Medical Coding</li>
+            <li>Hospital Administration</li>
+            <li>Medical Transcription</li>
+            <li>Medical Billing</li>
+            <li>Medical Records Management</li>
+          </ul>
+
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="fw-bold">⏱️ 1 Year</span>
+            <span class="fw-bold">💼 Career Program</span>
           </div>
 
-          <!-- CTA -->
-          <a 
-            href="https://wa.me/919895573357?text=Hi,%20I%20want%20to%20book%20the%20Web%20Design%20Course"
-            target="_blank"
-            class="btn btn-success w-100 rounded-3 fw-semibold">
-            <i class="bi bi-whatsapp"></i> Book Now on WhatsApp
+          <div class="small text-muted mb-3">
+            <div><strong class="text-dark">Single Payment:₹25,000</strong> </div>
+            <div><strong class="text-dark">EMI Option:₹30,000</strong> </div>
+          </div>
+
+          <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20enroll%20in%20Healthcare%20Mastery%20Bundle"
+             target="_blank"
+             class="btn btn-success w-100 rounded-3 fw-semibold mt-auto">
+            Enroll via WhatsApp
           </a>
         </div>
-
       </div>
-          </div><!-- End Service Item -->
+    </div>
 
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="card shadow-sm rounded-4 border-0">
-        
-        <!-- Image -->
-        <img src="https://imgs.search.brave.com/ESv76RG4Ro5_FAK4AgeCxJhUDQo5yJu_G-7Tjo19NDg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/Z3JhZGllbnQtdWkt/dXgtYmFja2dyb3Vu/ZF8yMy0yMTQ5MDQ3/MDExLmpwZz9zZW10/PWFpc19oeWJyaWQm/dz03NDAmcT04MA" class="card-img-top rounded-top-4" alt="Course">
 
-        <!-- Body -->
-        <div class="card-body">
-          <h5 class="card-title fw-semibold">Modern Web Design Course</h5>
-          <p class="card-text text-muted small">
-            Learn UI/UX, HTML, CSS & modern layouts with real projects.
+    <!-- 2. Medical Coding Career Bundle -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow-sm rounded-4 border-0 h-100">
+        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118"
+             class="card-img-top rounded-top-4 bundle-img"
+             alt="Medical Coding">
+
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-semibold">
+            Medical Coding Career Bundle – 1 Year Professional Program
+          </h5>
+
+          <p class="small text-muted">
+            One program. Complete coding skills. Strong career growth.
           </p>
 
-          <!-- Info -->
-          <div class="d-flex justify-content-between small text-muted mb-3">
-            <span style="color: black; font-weight: bolder;">⏱️ 4 Weeks</span>
-            <span style="color: black; font-weight: bolder;">₹400</span>
+          <h6 class="fw-semibold small mb-1">Courses Included</h6>
+          <ul class="small ps-3 mb-3">
+            <li>ICD-10-CM, CPT, HCPCS</li>
+            <li>CPC Preparation</li>
+            <li>AI-Integrated Coding & Billing</li>
+            <li>UAE RCM Guidelines</li>
+            <li>Resume & Interview Training</li>
+          </ul>
+
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="fw-bold">⏱️ 1 Year</span>
+            <span class="fw-bold">💼 Professional Program</span>
           </div>
 
-          <!-- CTA -->
-          <a 
-            href="https://wa.me/919895573357?text=Hi,%20I%20want%20to%20book%20the%20Web%20Design%20Course"
-            target="_blank"
-            class="btn btn-success w-100 rounded-3 fw-semibold">
-            <i class="bi bi-whatsapp"></i> Book Now on WhatsApp
+          <div class="small text-muted mb-3">
+            <div><strong class="text-dark">Single Payment: ₹25,000</strong></div>
+            <div><strong class="text-dark">EMI Option: ₹30,000</strong></div>
+          </div>
+
+          <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20enroll%20in%20Medical%20Coding%20Career%20Bundle"
+             target="_blank"
+             class="btn btn-success w-100 rounded-3 fw-semibold mt-auto">
+            Enroll via WhatsApp
           </a>
         </div>
-
       </div>
-          </div><!-- End Service Item -->
+    </div>
 
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="card shadow-sm rounded-4 border-0">
-        
-        <!-- Image -->
-        <img src="https://imgs.search.brave.com/ESv76RG4Ro5_FAK4AgeCxJhUDQo5yJu_G-7Tjo19NDg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/Z3JhZGllbnQtdWkt/dXgtYmFja2dyb3Vu/ZF8yMy0yMTQ5MDQ3/MDExLmpwZz9zZW10/PWFpc19oeWJyaWQm/dz03NDAmcT04MA" class="card-img-top rounded-top-4" alt="Course">
 
-        <!-- Body -->
-        <div class="card-body">
-          <h5 class="card-title fw-semibold">Modern Web Design Course</h5>
-          <p class="card-text text-muted small">
-            Learn UI/UX, HTML, CSS & modern layouts with real projects.
+    <!-- 3. Online Income Mastery Bundle -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow-sm rounded-4 border-0 h-100">
+        <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df"
+             class="card-img-top rounded-top-4 bundle-img"
+             alt="Online Income">
+
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-semibold">
+            Online Income Mastery Bundle – 1 Year Career Program
+          </h5>
+
+          <p class="small text-muted">
+            One program. Multiple skills. Build sustainable online income.
           </p>
 
-          <!-- Info -->
-          <div class="d-flex justify-content-between small text-muted mb-3">
-            <span style="color: black; font-weight: bolder;">⏱️ 4 Weeks</span>
-            <span style="color: black; font-weight: bolder;">₹400</span>
+          <h6 class="fw-semibold small mb-1">Courses Included</h6>
+          <ul class="small ps-3 mb-3">
+            <li>Digital Marketing</li>
+            <li>Certified Sales & Marketing</li>
+            <li>Entrepreneurship & Startup Launch</li>
+            <li>Virtual Assistant & Customer Support</li>
+            <li>Online Business Management</li>
+          </ul>
+
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="fw-bold">⏱️ 1 Year</span>
+            <span class="fw-bold">💼 Career Program</span>
           </div>
 
-          <!-- CTA -->
-          <a 
-            href="https://wa.me/919895573357?text=Hi,%20I%20want%20to%20book%20the%20Web%20Design%20Course"
-            target="_blank"
-            class="btn btn-success w-100 rounded-3 fw-semibold">
-            <i class="bi bi-whatsapp"></i> Book Now on WhatsApp
+          <div class="small text-muted mb-3">
+            <div><strong class="text-dark">Single Payment: ₹25,000</strong></div>
+            <div><strong class="text-dark">EMI Option: ₹30,000</strong></div>
+          </div>
+
+          <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20enroll%20in%20Online%20Income%20Mastery%20Bundle"
+             target="_blank"
+             class="btn btn-success w-100 rounded-3 fw-semibold mt-auto">
+            Enroll via WhatsApp
           </a>
         </div>
-
       </div>
-          </div><!-- End Service Item -->
+    </div>
+
+  </div>
+</div>
+
+          <!-- <h2 class="text-center fw-bold">Online Income Courses</H2> -->
+        
+          <!-- End Service Item -->
 <h2 class="text-center fw-bold">Healthcare Career Courses</H2>
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
-            <div class="card shadow-sm rounded-4 border-0">
-        
-        <!-- Image -->
-        <img src="https://imgs.search.brave.com/ESv76RG4Ro5_FAK4AgeCxJhUDQo5yJu_G-7Tjo19NDg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/Z3JhZGllbnQtdWkt/dXgtYmFja2dyb3Vu/ZF8yMy0yMTQ5MDQ3/MDExLmpwZz9zZW10/PWFpc19oeWJyaWQm/dz03NDAmcT04MA" class="card-img-top rounded-top-4" alt="Course">
+          <div class="container my-4">
+  <div class="row g-4">
 
-        <!-- Body -->
-        <div class="card-body">
-          <h5 class="card-title fw-semibold">Modern Web Design Course</h5>
-          <p class="card-text text-muted small">
-            Learn UI/UX, HTML, CSS & modern layouts with real projects.
+    <!-- 1. Medical Terminology -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card shadow-sm rounded-4 border-0 h-100">
+        <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+             class="card-img-top rounded-top-4 course-img"
+             alt="Medical Terminology">
+
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-semibold">Medical Terminology Foundation</h5>
+
+          <p class="small text-muted">
+            Core medical terms, abbreviations, and practical usage in healthcare documentation.
           </p>
 
-          <!-- Info -->
-          <div class="d-flex justify-content-between small text-muted mb-3">
-            <span style="color: black; font-weight: bolder;">⏱️ 4 Weeks</span>
-            <span style="color: black; font-weight: bolder;">₹400</span>
-          </div>
+          <h6 class="fw-semibold small mb-1">What You Will Learn</h6>
+          <ul class="small ps-3 mb-3">
+            <li>Core medical terms</li>
+            <li>Common abbreviations</li>
+            <li>Healthcare documentation usage</li>
+          </ul>
 
-          <!-- CTA -->
-          <a 
-            href="https://wa.me/919895573357?text=Hi,%20I%20want%20to%20book%20the%20Web%20Design%20Course"
-            target="_blank"
-            class="btn btn-success w-100 rounded-3 fw-semibold">
-            <i class="bi bi-whatsapp"></i> Book Now on WhatsApp
-          </a>
-        </div>
-
-      </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
-            <div class="card shadow-sm rounded-4 border-0">
-        
-        <!-- Image -->
-        <img src="https://imgs.search.brave.com/ESv76RG4Ro5_FAK4AgeCxJhUDQo5yJu_G-7Tjo19NDg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/Z3JhZGllbnQtdWkt/dXgtYmFja2dyb3Vu/ZF8yMy0yMTQ5MDQ3/MDExLmpwZz9zZW10/PWFpc19oeWJyaWQm/dz03NDAmcT04MA" class="card-img-top rounded-top-4" alt="Course">
-
-        <!-- Body -->
-        <div class="card-body">
-          <h5 class="card-title fw-semibold">Modern Web Design Course</h5>
-          <p class="card-text text-muted small">
-            Learn UI/UX, HTML, CSS & modern layouts with real projects.
+          <h6 class="fw-semibold small mb-1">Why Join</h6>
+          <p class="small text-muted">
+            Quick, focused, career-ready learning. Affordable and beginner-friendly.
           </p>
 
-          <!-- Info -->
-          <div class="d-flex justify-content-between small text-muted mb-3">
-            <span style="color: black; font-weight: bolder;">⏱️ 4 Weeks</span>
-            <span style="color: black; font-weight: bolder;">₹400</span>
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="fw-bold">⏱️ 1 Week</span>
+            <span class="fw-bold">💰 ₹499</span>
           </div>
 
-          <!-- CTA -->
-          <a 
-            href="https://wa.me/919895573357?text=Hi,%20I%20want%20to%20book%20the%20Web%20Design%20Course"
-            target="_blank"
-            class="btn btn-success w-100 rounded-3 fw-semibold">
-            <i class="bi bi-whatsapp"></i> Book Now on WhatsApp
+          <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20join%20Medical%20Terminology%20Foundation"
+             class="btn btn-success w-100 rounded-3 fw-semibold mt-auto" target="_blank">
+            Enroll via WhatsApp
           </a>
         </div>
-
       </div>
-          </div><!-- End Service Item -->
+    </div>
 
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
-           <div class="card shadow-sm rounded-4 border-0">
-        
-        <!-- Image -->
-        <img src="https://imgs.search.brave.com/ESv76RG4Ro5_FAK4AgeCxJhUDQo5yJu_G-7Tjo19NDg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/Z3JhZGllbnQtdWkt/dXgtYmFja2dyb3Vu/ZF8yMy0yMTQ5MDQ3/MDExLmpwZz9zZW10/PWFpc19oeWJyaWQm/dz03NDAmcT04MA" class="card-img-top rounded-top-4" alt="Course">
+    <!-- 2. ICD-10 -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card shadow-sm rounded-4 border-0 h-100">
+        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118"
+             class="card-img-top rounded-top-4 course-img"
+             alt="ICD Coding">
 
-        <!-- Body -->
-        <div class="card-body">
-          <h5 class="card-title fw-semibold">Modern Web Design Course</h5>
-          <p class="card-text text-muted small">
-            Learn UI/UX, HTML, CSS & modern layouts with real projects.
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-semibold">ICD-10-CM Guidelines Foundation</h5>
+
+          <p class="small text-muted">
+            Learn ICD-10 structure, coding guidelines, and practical hospital coding tips.
           </p>
 
-          <!-- Info -->
-          <div class="d-flex justify-content-between small text-muted mb-3">
-            <span style="color: black; font-weight: bolder;">⏱️ 4 Weeks</span>
-            <span style="color: black; font-weight: bolder;">₹400</span>
+          <h6 class="fw-semibold small mb-1">What You Will Learn</h6>
+          <ul class="small ps-3 mb-3">
+            <li>ICD-10-CM structure</li>
+            <li>Key coding guidelines</li>
+            <li>Hospital coding tips</li>
+          </ul>
+
+          <h6 class="fw-semibold small mb-1">Why Join</h6>
+          <p class="small text-muted">
+            Quick, focused, career-ready learning. Affordable and beginner-friendly.
+          </p>
+
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="fw-bold">⏱️ 1 Week</span>
+            <span class="fw-bold">💰 ₹499</span>
           </div>
 
-          <!-- CTA -->
-          <a 
-            href="https://wa.me/919895573357?text=Hi,%20I%20want%20to%20book%20the%20Web%20Design%20Course"
-            target="_blank"
-            class="btn btn-success w-100 rounded-3 fw-semibold">
-            <i class="bi bi-whatsapp"></i> Book Now on WhatsApp
+          <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20join%20ICD-10-CM%20Foundation"
+             class="btn btn-success w-100 rounded-3 fw-semibold mt-auto" target="_blank">
+            Enroll via WhatsApp
           </a>
         </div>
-
       </div>
-          </div><!-- End Service Item -->
+    </div>
+
+    <!-- 3. Medical Billing -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card shadow-sm rounded-4 border-0 h-100">
+        <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063"
+             class="card-img-top rounded-top-4 course-img"
+             alt="Medical Billing">
+
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-semibold">Medical Billing Foundation</h5>
+
+          <p class="small text-muted">
+            Understand billing basics, claims, patient invoices, and insurance workflows.
+          </p>
+
+          <h6 class="fw-semibold small mb-1">What You Will Learn</h6>
+          <ul class="small ps-3 mb-3">
+            <li>Billing & claims basics</li>
+            <li>Invoices & insurance</li>
+            <li>Billing software intro</li>
+          </ul>
+
+          <h6 class="fw-semibold small mb-1">Why Join</h6>
+          <p class="small text-muted">
+            Quick, practical, career-focused, and beginner-friendly.
+          </p>
+
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="fw-bold">⏱️ 1 Week</span>
+            <span class="fw-bold">💰 ₹499</span>
+          </div>
+
+          <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20join%20Medical%20Billing%20Foundation"
+             class="btn btn-success w-100 rounded-3 fw-semibold mt-auto" target="_blank">
+            Enroll via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. AI in Healthcare -->
+    <div class="col-md-6 col-lg-3">
+      <div class="card shadow-sm rounded-4 border-0 h-100">
+        <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232"
+             class="card-img-top rounded-top-4 course-img"
+             alt="AI Healthcare">
+
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title fw-semibold">AI in Healthcare Foundation</h5>
+
+          <p class="small text-muted">
+            Explore AI fundamentals and how AI is transforming coding, billing, and hospitals.
+          </p>
+
+          <h6 class="fw-semibold small mb-1">What You Will Learn</h6>
+          <ul class="small ps-3 mb-3">
+            <li>AI fundamentals</li>
+            <li>AI in coding & billing</li>
+            <li>Hospital AI tools overview</li>
+          </ul>
+
+          <h6 class="fw-semibold small mb-1">Why Join</h6>
+          <p class="small text-muted">
+            Quick, practical, career-focused, and beginner-friendly.
+          </p>
+
+          <div class="d-flex justify-content-between small mb-2">
+            <span class="fw-bold">⏱️ 1 Week</span>
+            <span class="fw-bold">💰 ₹499</span>
+          </div>
+
+          <a href="https://wa.me/917306581090?text=Hi,%20I%20want%20to%20join%20AI%20in%20Healthcare%20Foundation"
+             class="btn btn-success w-100 rounded-3 fw-semibold mt-auto" target="_blank">
+            Enroll via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
 
         </div>
 
